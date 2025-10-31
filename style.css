@@ -15,6 +15,7 @@
     background-blend-mode: overlay;
     background-color: rgba(0, 0, 0, 0.6);
     color: whitesmoke;
+    overflow: hidden;
 }
 
 nav input {
@@ -23,27 +24,46 @@ nav input {
     border-radius: 5px;
 }
 
-section{
+section {
     background-color: #000000;
 }
 
 .butt {
     overflow-x: scroll;
     scrollbar-width: none;
-    
-
 }
 
 .tech {
-    
-    height: 50vh;
-    border-radius: 100px;
+
+    border-radius: 30px;
     border: 1px solid black;
     display: flex;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+
 }
+
+.tech:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.shows{
+    width: 24%;
+    height: 10vh;
+    border-radius: 50%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 140px;
+    margin-top: 50px;
+}
+
+.items{
+    justify-self: center;
+}
+
 
 
 
@@ -54,20 +74,34 @@ section{
         margin-top: 20px;
     }
 
-    .nav-div{
+    .nav-div {
         display: flex;
         justify-content: space-between;
         padding-left: 0;
         padding-right: 0;
     }
 
-    .Sign input{
+    .Sign input {
         width: 80%;
         padding: 50px;
     }
 
-    .olori{
+    .olori {
         height: 70vh;
     }
-}
 
+    .items{
+        flex-direction: column;
+        height: 160vh;
+        
+        
+        
+    }
+    .shows{
+        margin-bottom: 30px;
+    }
+
+    .display{
+        width: 50%;
+    }
+}
