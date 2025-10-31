@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* header */
+.olori {
+    height: 90vh;
+    width: 100%;
+    background-image: url('./image/imgi_44_NG-en-20250908-TRIFECTA-perspective_d3f5e6d7-dd6c-4cc2-9198-1f1575b5aa97_small.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: overlay;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: whitesmoke;
+}
+
+nav input {
+    background-color: rgba(128, 128, 128, 0.384);
+    border: 1px solid none;
+    border-radius: 5px;
+}
+
+section{
+    background-color: #000000;
+}
+
+.butt {
+    overflow-x: scroll;
+    scrollbar-width: none;
+    
+
+}
+
+.tech {
+    
+    height: 50vh;
+    border-radius: 100px;
+    border: 1px solid black;
+    display: flex;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+
+
+@media (max-width: 480px) {
+    .Sign button {
+        margin-top: 20px;
+    }
+
+    .nav-div{
+        display: flex;
+        justify-content: space-between;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .Sign input{
+        width: 80%;
+        padding: 50px;
+    }
+
+    .olori{
+        height: 70vh;
+    }
+}
+
